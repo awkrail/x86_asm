@@ -1,0 +1,56 @@
+# Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.a
+*.lib
+*.la
+*.lo
+
+# Shared objects
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.out
+*.exe
+*.app
+
+# Linker output
+*.map
+*.ilk
+*.exp
+
+# Dependency files
+*.d
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories
+build/
+bin/
+
+# Profiling
+perf.data
+perf.data.old
+gmon.out
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
